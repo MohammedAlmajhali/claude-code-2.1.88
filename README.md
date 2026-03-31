@@ -1,4 +1,4 @@
-# Mohammed Code
+# Claude Code 2.1.88
 
 > Modified build of Claude Code v2.1.88 — Claude's official CLI, rebuilt from source with custom branding.
 
