@@ -4,6 +4,9 @@
 
 **Disclaimer**: The original source code is the intellectual property of **Anthropic and Claude**. This repository is provided strictly for technical research, study, and educational exchange. **Commercial use is strictly prohibited.**
 
+---
+![Mohammed Code](assets/logo.png)
+---
 ## Features
 
 - Full AI coding assistant in your terminal
